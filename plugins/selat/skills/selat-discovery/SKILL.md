@@ -197,7 +197,7 @@ selat run "scrape an instagram profile" \
   --input '{"directUrls":["https://www.instagram.com/nasa/"],"resultsLimit":1}'
 ```
 
-`selat run` buys **one** token ($1.05 — $1 of Apify credit + SELAT's 5% fee) through the
+`selat run` buys **one** token ($1 minimum, at the router's live quote) through the
 Router *only if you don't already hold a valid one*, then calls the Actor with an
 `Authorization: Bearer <token>` header.
 
@@ -231,9 +231,9 @@ Only **pay-per-event** Actors are supported; **rental and pay-per-usage Actors a
 Actor input is per-Actor (e.g. `{"username":["natgeo"],"resultsLimit":3}`) — read its schema. So:
 
 - Confirm the spend with the user on the **first** purchase only. Later calls within the
-  same token's life are already paid for — just run them; don't re-ask to spend $1.05.
+  same token's life are already paid for — just run them; don't re-ask.
 - After a purchase, **make the next call with the token, do not probe again.** Seeing a
-  fresh "$1.05 quote" for a second call means you're wrongly re-buying — stop and reuse.
+  fresh token quote for a second call means you're wrongly re-buying — stop and reuse.
 - Check the remaining prepaid balance any time with `selat spend`.
 
 ## Guardrails (always)
