@@ -147,7 +147,7 @@ jobs:
             with lifecycle scripts disabled, resynced the documented no-plugin pin in
             `README.md`, `install.md`, and `guides/*.md`, bumped the plugin version so
             `claude plugin update` picks the refresh up, then validated direct versions,
-            npm integrity metadata, the `ws@8.21.0` override, the SessionStart
+            npm integrity metadata, the `ws@8.23.4` override, the SessionStart
             installer's `npm ci --ignore-scripts` contract, byte-identical vendored
             copies in `plugins/selat-hermes/` (subdirectory install), and that no doc
             still names a superseded CLI version.

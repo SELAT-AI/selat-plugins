@@ -74,7 +74,7 @@ const doc = {
     "@selat-ai/selat-discovery": discovery,
     "@selat-ai/selat-pay": pay,
   },
-  overrides: { ws: "8.21.0" },
+  overrides: { ws: "8.23.4" },
 };
 require("node:fs").writeFileSync(manifest, JSON.stringify(doc, null, 2) + "\n");
 NODE
@@ -96,8 +96,8 @@ for (const [name, expected] of Object.entries(manifest.dependencies)) {
   }
 }
 const ws = lock.packages?.["node_modules/ws"];
-if (!ws || ws.version !== "8.21.0" || !ws.integrity) {
-  throw new Error("lock does not enforce ws@8.21.0 with integrity metadata");
+if (!ws || ws.version !== "8.23.4" || !ws.integrity) {
+  throw new Error("lock does not enforce ws@8.23.4 with integrity metadata");
 }
 NODE
 
