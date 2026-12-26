@@ -61,7 +61,7 @@ for (const name of expectedNames) {
 if (manifest.dependencies["@selat-ai/selat-cli"] !== pin) {
   throw new Error(`runtime manifest CLI ${manifest.dependencies["@selat-ai/selat-cli"]} does not match pin ${pin}`);
 }
-if (manifest.overrides?.ws !== "8.21.0") throw new Error("runtime manifest must override ws to 8.21.0");
+if (manifest.overrides?.ws !== "8.23.4") throw new Error("runtime manifest must override ws to 8.23.4");
 const root = lock.packages?.[""];
 if (!root) throw new Error("runtime lockfile has no root package entry");
 for (const name of expectedNames) {
@@ -73,8 +73,8 @@ for (const name of expectedNames) {
   }
 }
 const ws = lock.packages?.["node_modules/ws"];
-if (!ws || ws.version !== "8.21.0" || !ws.resolved || !ws.integrity) {
-  throw new Error("runtime lock does not enforce resolved/integrity-pinned ws@8.21.0");
+if (!ws || ws.version !== "8.23.4" || !ws.resolved || !ws.integrity) {
+  throw new Error("runtime lock does not enforce resolved/integrity-pinned ws@8.23.4");
 }
 NODE
 
@@ -150,7 +150,7 @@ done
   exit 5
 }
 
-printf 'SELAT runtime lock valid: cli=%s discovery=%s pay=%s ws=8.21.0\n' \
+printf 'SELAT runtime lock valid: cli=%s discovery=%s pay=%s ws=8.23.4\n' \
   "$PIN_VERSION" \
   "$(node -p "require('$MANIFEST').dependencies['@selat-ai/selat-discovery']")" \
   "$(node -p "require('$MANIFEST').dependencies['@selat-ai/selat-pay']")"

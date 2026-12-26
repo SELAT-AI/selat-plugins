@@ -9,6 +9,6 @@
     "@selat-ai/selat-pay": "0.12.5"
   },
   "overrides": {
-    "ws": "8.21.0"
+    "ws": "8.23.4"
   }
 }
